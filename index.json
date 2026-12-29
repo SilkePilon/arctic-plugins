@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "plugins": [
+    {
+      "id": "lilaccflowerr.tailscale",
+      "name": "Tailscale",
+      "version": "0.5.0",
+      "api": "1.0",
+      "description": "A Tailscale console: see your devices, pick an exit node and run tailscale commands.",
+      "license": "MIT",
+      "author": "LilaccFlowerr",
+      "homepage": "https://github.com/LilaccFlowerr/Tailscale-plugin-arctic",
+      "tags": [
+        "tailscale",
+        "vpn",
+        "network",
+        "console"
+      ],
+      "capabilities": [
+        "overlay",
+        "shaders",
+        "process",
+        "network",
+        "ipc"
+      ],
+      "repo": "https://github.com/LilaccFlowerr/Tailscale-plugin-arctic",
+      "commit": "29d4f7167071e941ada16abf7e02c34e029cb883"
+    },
+    {
+      "id": "mvkweb.mvks-paper",
+      "name": "Mvk's Paper",
+      "version": "1.1.0",
+      "api": "1.2",
+      "description": "Your desktop widgets, drawn in pencil on paper, tracing paper or glass.",
+      "license": "MIT",
+      "author": "Mvk",
+      "homepage": "https://github.com/Mvkweb/mvks-paper",
+      "tags": [
+        "widgets",
+        "paper",
+        "sketch",
+        "pencil"
+      ],
+      "capabilities": [
+        "shaders",
+        "media",
+        "stats",
+        "network"
+      ],
+      "repo": "https://github.com/Mvkweb/mvks-paper",
+      "commit": "d3ef279a48ae2b19d1a44c537cbecd658cb69fc9",
+      "widgetStyles": [
+        {
+          "id": "paper",
+          "title": "Paper",
+          "kinds": [
+            "dial",
+            "date",
+            "globe",
+            "calendar",
+            "weather",
+            "cover",
+            "lyrics",
+            "cpu",
+            "gpu",
+            "ram",
+            "disk",
+            "battery",
+            "note",
+            "todo",
+            "bar",
+            "notch",
+            "panel",
+            "sidebar",
+            "control",
+            "tile",
+            "dock",
+            "launcher"
+          ]
+        }
+      ]
+    }
+  ],
+  "revoked": {}
+}
